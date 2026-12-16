@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>故事与编剧 · TVCN</title>
+  <link href="https://story.tvcn.org/"/>
+  <link rel="self" type="application/atom+xml" href="https://story.tvcn.org/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://story.tvcn.org/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>小成本场景经济：1 个空间拍 6 场戏的 3 个条件</title>
+    <link href="https://story.tvcn.org/article/article-scene-economy/"/>
+    <id>https://story.tvcn.org/article/article-scene-economy/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>讲清如何在 1 个空间安排 6 场戏：用 3 个区角、2 套灯光和 1 份时间表控制转场与拍摄顺序。</summary>
+  </entry>
+  <entry>
+    <title>把潜台词落成动作：3 个改写步骤</title>
+    <link href="https://story.tvcn.org/article/article-subtext-action/"/>
+    <id>https://story.tvcn.org/article/article-subtext-action/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>讲清如何把“人物心里想什么”改成可拍摄动作：先写隐藏目标、再做反向动作、最后留 1 个可观察反应。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构</title>
+    <link href="https://story.tvcn.org/article/case-documentary-interview/"/>
+    <id>https://story.tvcn.org/article/case-documentary-interview/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教学复合复盘：5 分钟纪录短片只拍 1 位受访者，用 3 个问题段落和 2 段空镜，把人物变化讲清而不靠旁白。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：2 分钟竖屏短剧首集的 3 次钩子</title>
+    <link href="https://story.tvcn.org/article/case-short-drama-pilot/"/>
+    <id>https://story.tvcn.org/article/case-short-drama-pilot/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教学复合复盘：2 分钟竖屏短剧首集如何按 0–3 秒、30 秒、90 秒放 3 次钩子，并在结尾留 1 个未解决的问题。</summary>
+  </entry>
+  <entry>
+    <title>覆盖与分镜：从 Shot Sheet 到 Animatic</title>
+    <link href="https://story.tvcn.org/article/deep-coverage-board/"/>
+    <id>https://story.tvcn.org/article/deep-coverage-board/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>分镜不是画得漂亮，而是 shot sheet、coverage 和 animatic 能在剪辑台上兑现。</summary>
+  </entry>
+  <entry>
+    <title>对白潜台词：一个人也能演</title>
+    <link href="https://story.tvcn.org/article/deep-dialogue-subtext/"/>
+    <id>https://story.tvcn.org/article/deep-dialogue-subtext/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>好对白不是把心里话说出来，而是让角色说一件事、做另一件事。</summary>
+  </entry>
+  <entry>
+    <title>表演指导：排练、给笔记、尺度</title>
+    <link href="https://story.tvcn.org/article/deep-performance-direction/"/>
+    <id>https://story.tvcn.org/article/deep-performance-direction/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>把一场戏拆成目标、阻碍、动作和镜头尺度：先无声走位，再每次只给一条可执行笔记，用同条件回放判断改变是否可见。</summary>
+  </entry>
+  <entry>
+    <title>场景发动机：欲望、障碍、转折</title>
+    <link href="https://story.tvcn.org/article/deep-scene-engine/"/>
+    <id>https://story.tvcn.org/article/deep-scene-engine/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>场景不是信息交换，而是一个人想要东西、被挡住、被迫改变。</summary>
+  </entry>
+  <entry>
+    <title>物件叙事：让道具替一句台词</title>
+    <link href="https://story.tvcn.org/article/deep-scene-object/"/>
+    <id>https://story.tvcn.org/article/deep-scene-object/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>道具不是背景；当人物主动使用它、它发生变化、最后留在画面里，它就能替一句解释台词。</summary>
+  </entry>
+  <entry>
+    <title>场景缝合：转场、插入、看板</title>
+    <link href="https://story.tvcn.org/article/deep-scene-stitch/"/>
+    <id>https://story.tvcn.org/article/deep-scene-stitch/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>场景之间不是靠转场特效接上，而是靠一个未完成的动作和下一场的第一个信息。</summary>
+  </entry>
+  <entry>
+    <title>无对白场景：不靠台词讲完一段</title>
+    <link href="https://story.tvcn.org/article/deep-silent-scene/"/>
+    <id>https://story.tvcn.org/article/deep-silent-scene/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>删掉台词不等于无对白；无对白要靠欲望、动作、障碍和代价四件事，把信息变成可见的变化。</summary>
+  </entry>
+  <entry>
+    <title>结构转折：中点、结尾、格式</title>
+    <link href="https://story.tvcn.org/article/deep-structure-turn/"/>
+    <id>https://story.tvcn.org/article/deep-structure-turn/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>结构不是三幕模板，而是中点把方向翻一次、结尾把选择付一次代价。</summary>
+  </entry>
+  <entry>
+    <title>5 天一场戏重写学习路径</title>
+    <link href="https://story.tvcn.org/article/path-scene-rewrite/"/>
+    <id>https://story.tvcn.org/article/path-scene-rewrite/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 5 天、1 场 2 页戏走完重写 4 步：读出现问题、定 1 个变化、重排节拍、朗读验证，每天只改 1 层。</summary>
+  </entry>
+  <entry>
+    <title>给演员调戏用动词：3 种指令比“再自然点”有效</title>
+    <link href="https://story.tvcn.org/article/story-actor-adjust-verbs/"/>
+    <id>https://story.tvcn.org/article/story-actor-adjust-verbs/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>现场给演员指令用可执行动词：把“再自然点”换成“靠近他半步”“说完这句再看她一眼”“把声音压低一点”，一次只给 1 个动作，拍完 2 条再换。</summary>
+  </entry>
+  <entry>
+    <title>真实事件改编：从 3000 字报道到 1 场戏的取舍</title>
+    <link href="https://story.tvcn.org/article/story-adaptation-true-event/"/>
+    <id>https://story.tvcn.org/article/story-adaptation-true-event/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>真实事件改编一场戏只保留 1 个核心冲突：从 3000 字报道里挑 1 个时间点、2 个人物和 1 个决定，把事实与虚构标在两栏，不把记者结论塞进人物嘴。</summary>
+  </entry>
+  <entry>
+    <title>10 分钟短片节拍表：8 个节拍各占多少秒</title>
+    <link href="https://story.tvcn.org/article/story-beat-sheet-10min/"/>
+    <id>https://story.tvcn.org/article/story-beat-sheet-10min/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>10 分钟短片按 8 个节拍排：开场 1 分钟、建置 1.5 分钟、触发 1 分钟、第一次行动 1.5 分钟、中点 1 分钟、低谷 1.5 分钟、高潮 1.5 分钟、结尾 1 分钟，共 10 分钟。</summary>
+  </entry>
+  <entry>
+    <title>儿童演员现场引导：3 个规则不靠反复喊重来</title>
+    <link href="https://story.tvcn.org/article/story-child-actor-direction/"/>
+    <id>https://story.tvcn.org/article/story-child-actor-direction/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>现场引导儿童演员用 3 个规则：一次只给 1 个游戏化动作、每条最多 3 次机会、先拍需要的反应再保安全，不用抽象情绪词。</summary>
+  </entry>
+  <entry>
+    <title>潜台词改写：把 10 句直说台词改成动作的 3 步</title>
+    <link href="https://story.tvcn.org/article/story-dialogue-subtext-pass/"/>
+    <id>https://story.tvcn.org/article/story-dialogue-subtext-pass/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>对白去直说不靠删台词：先标出每句台词想说的真实意图，再把一半改成动作或道具，最后只留 1 句最关键的直说，观众才愿意听。</summary>
+  </entry>
+  <entry>
+    <title>短片开场前 5 页：让观众 90 秒内知道跟谁走</title>
+    <link href="https://story.tvcn.org/article/story-opening-5pages/"/>
+    <id>https://story.tvcn.org/article/story-opening-5pages/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>短片开场 5 页写 3 件事：第 1 页给人物一个具体动作，第 2–3 页给一个挡路的问题，第 4–5 页让人物做出第一个选择，不先交代背景设定。</summary>
+  </entry>
+  <entry>
+    <title>90 分钟排练安排：读、走、定 3 段怎么分</title>
+    <link href="https://story.tvcn.org/article/story-rehearsal-blocking-90/"/>
+    <id>https://story.tvcn.org/article/story-rehearsal-blocking-90/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>排练 90 分钟按 3 段用：20 分钟剧本围读只解决意思、40 分钟走位确定动线与道具、30 分钟带妆连排并记下 3 个需要改的点。</summary>
+  </entry>
+  <entry>
+    <title>场景目标与障碍：每场写 2 行让对白自然</title>
+    <link href="https://story.tvcn.org/article/story-scene-objective-obstacle/"/>
+    <id>https://story.tvcn.org/article/story-scene-objective-obstacle/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>写场景前先写 2 行：人物这场想要什么、谁或什么在挡着；两行都写不出冲突，这场就删或并，不要靠对白解释。</summary>
+  </entry>
+  <entry>
+    <title>剧本围读 30 分钟：4 个环节把问题读出来</title>
+    <link href="https://story.tvcn.org/article/story-table-read-30min/"/>
+    <id>https://story.tvcn.org/article/story-table-read-30min/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>剧本围读控制在 30 分钟：5 分钟分角色、15 分钟通读、5 分钟标停顿与听不清的句子、5 分钟只改 3 个最大问题，不当场大改。</summary>
+  </entry>
+  <entry>
+    <title>对白精修记录表：3 轮删改把 400 字压到 280 字</title>
+    <link href="https://story.tvcn.org/article/template-dialogue-pass/"/>
+    <id>https://story.tvcn.org/article/template-dialogue-pass/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给一场戏对白精修用的 1 页表：记录 3 轮删改前后字数、删掉的理由和朗读时长，防止越改越长。</summary>
+  </entry>
+  <entry>
+    <title>一场戏节拍拆解表：6 拍与变化检查模板</title>
+    <link href="https://story.tvcn.org/article/template-scene-breakdown/"/>
+    <id>https://story.tvcn.org/article/template-scene-breakdown/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给编剧拆一场 2 页戏用的 6 拍表：每拍填谁做什么、谁回应、悬念是什么，并检查结尾变化。</summary>
+  </entry>
+  <entry>
+    <title>剧本围读检查工具：90 分钟读完并记 3 类问题</title>
+    <link href="https://story.tvcn.org/article/tool-read-through-check/"/>
+    <id>https://story.tvcn.org/article/tool-read-through-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给剧本围读用的 1 页检查工具：90 分钟读完 30 页、按节奏、动机、台词 3 类记问题，会后 24 小时内分派修改。</summary>
+  </entry>
+  <entry>
+    <title>复试：用同一段动作对比</title>
+    <link href="https://story.tvcn.org/article/casting-callback/"/>
+    <id>https://story.tvcn.org/article/casting-callback/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>复试别让演员重新演一段，让两个人做同一个动作，才看得出差别。</summary>
+  </entry>
+  <entry>
+    <title>喜剧：先搭预期，再拆</title>
+    <link href="https://story.tvcn.org/article/comedy-writing/"/>
+    <id>https://story.tvcn.org/article/comedy-writing/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>喜剧先让观众准确预测下一秒，再只拆掉一个关键条件。</summary>
+  </entry>
+  <entry>
+    <title>给演员的笔记：一句能执行的话</title>
+    <link href="https://story.tvcn.org/article/notes-to-actor/"/>
+    <id>https://story.tvcn.org/article/notes-to-actor/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>给演员的笔记一句就够，而且要能执行；三句建议等于没有建议。</summary>
+  </entry>
+  <entry>
+    <title>改稿：先删解释，再补动作</title>
+    <link href="https://story.tvcn.org/article/rewrite-pass/"/>
+    <id>https://story.tvcn.org/article/rewrite-pass/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>改稿先删解释，再补一个能看见的动作；两件事常常是同一件事。</summary>
+  </entry>
+  <entry>
+    <title>短剧剧本：30 秒一个钩子</title>
+    <link href="https://story.tvcn.org/article/short-drama-script/"/>
+    <id>https://story.tvcn.org/article/short-drama-script/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>短剧剧本按“钩子—反转—留扣”写，每三十秒必须发生一件改变局面的事。</summary>
+  </entry>
+</feed>
